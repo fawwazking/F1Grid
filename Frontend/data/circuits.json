@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "albert-park",
+    "name": "Albert Park Circuit",
+    "city": "Melbourne",
+    "country": "Australia",
+    "grand_prix_name": "Australian Grand Prix",
+    "select_reason": "Venue ikonik pembuka musim; balapan street cepat dengan sejarah sejak 1996.",
+    "about": "Lintasan di tepi Danau Albert, Melbourne, dipakai sejak GP Australia 1996. Dikenal sebagai street circuit cepat dengan run-off lebar dan tikungan 12-13 yang ikonik di depan tribun utama. Tuan rumah balapan pembuka musim selama 2026.",
+    "layout_label": "Albert Park layout (2026-era, 4.397 km, street-style parkland circuit)",
+    "map_path": "circuit/albert-park.svg",
+    "top_winners": [
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 4
+      },
+      {
+        "driver_id": "jenson-button",
+        "driver_name": "Jenson Button",
+        "wins": 3
+      },
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 3
+      },
+      {
+        "driver_id": "david-coulthard",
+        "driver_name": "David Coulthard",
+        "wins": 2
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 2
+      }
+    ],
+    "history_from": 1996,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 29 main races; 28 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "baku",
+    "name": "Baku City Circuit",
+    "city": "Baku",
+    "country": "Azerbaijan",
+    "grand_prix_name": "European / Azerbaijan Grand Prix",
+    "select_reason": "GP Eropa/Armenia sejak 2016; street circuit kota terpanjang di kalender.",
+    "about": "Lintasan jalanan kota 6,003 km melintasi pusat Kota Baku, GP sejak 2016. Dikenal punya tikungan 180° rapat dan jalan sempit urban; salah satu street circuit terpanjang F1.",
+    "layout_label": "Baku City layout (2026-era, 6.003 km, urban street with 11 turns)",
+    "map_path": "circuit/baku.svg",
+    "top_winners": [
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 2
+      },
+      {
+        "driver_id": "sergio-perez",
+        "driver_name": "Sergio Pérez",
+        "wins": 2
+      },
+      {
+        "driver_id": "daniel-ricciardo",
+        "driver_name": "Daniel Ricciardo",
+        "wins": 1
+      },
+      {
+        "driver_id": "george-russell",
+        "driver_name": "George Russell",
+        "wins": 1
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 1
+      }
+    ],
+    "history_from": 2016,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 9 main races; 8 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-catalunya",
+    "name": "Circuit de Barcelona-Catalunya",
+    "city": "Barcelona",
+    "country": "Spanyol",
+    "grand_prix_name": "Spanish Grand Prix",
+    "select_reason": "Uji pra-musim utama F1; GP Spanyol bersejarah sejak 1950 (venue berganti, ini Catalunya).",
+    "about": "Lintasan uji utama F1 sejak 1991 (diganti ke GP Spanyol 1991 setelah Jerez). Dipakai untuk tes pra-musim bertahun-tahun. Dikenal punya chicane Turn 3 dan layout yang bisa dikonfigurasi ulang.",
+    "layout_label": "Barcelona layout (2026-era, 4.657 km, 'old chicane' variant at Turn 3)",
+    "map_path": "circuit/barcelona-catalunya.svg",
+    "top_winners": [
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 6
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 4
+      },
+      {
+        "driver_id": "mika-hakkinen",
+        "driver_name": "Mika Häkkinen",
+        "wins": 3
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 2
+      },
+      {
+        "driver_id": "nigel-mansell",
+        "driver_name": "Nigel Mansell",
+        "wins": 2
+      }
+    ],
+    "history_from": 1991,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 26 main races; 25 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "circuit-of-the-americas",
+    "name": "Circuit of the Americas (COTA)",
+    "city": "Austin",
+    "country": "Amerika Serikat",
+    "grand_prix_name": "United States Grand Prix (Austin, 2012+)",
+    "select_reason": "GP AS era 2012+; lintasan flagship F1 di Amerika Utara.",
+    "about": "Lintasan 5,513 km di Austin, Texas, GP AS sejak 2012. Dikenal punya elevation change, Sektor 1 berkecepatan tinggi, dan pit straight dengan overtake sulit.",
+    "layout_label": "COTA layout (2026-era, 5.513 km, elevation change + fast sector 1)",
+    "map_path": "circuit/circuit-of-the-americas.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 5
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 4
+      },
+      {
+        "driver_id": "charles-leclerc",
+        "driver_name": "Charles Leclerc",
+        "wins": 1
+      },
+      {
+        "driver_id": "kimi-antonelli",
+        "driver_name": "Kimi Antonelli",
+        "wins": 1
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 1
+      }
+    ],
+    "history_from": 2012,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 14 main races; 13 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "gilles-villeneuve",
+    "name": "Circuit Gilles Villeneuve",
+    "city": "Montreal",
+    "country": "Kanada",
+    "grand_prix_name": "Canadian Grand Prix",
+    "select_reason": "GP Kanada klasik sejak 1967; lintasan ikonik Amerika Utara dengan pit lane paling ramai.",
+    "about": "Lintasan di Parc J.-A.-C.-Bouchard, Montreal, dihormati dengan nama Ayrton Senna-adjacent 'Gilles Villeneuve' sejak 1979. Dikenal punya chicane awal berkecepatan tinggi dan pit lane paling sibuk F1.",
+    "layout_label": "Gilles Villeneuve layout (2026-era, 4.375 km, chicanes + backstretch)",
+    "map_path": "circuit/gilles-villeneuve.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 7
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 7
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 3
+      },
+      {
+        "driver_id": "nelson-piquet",
+        "driver_name": "Nelson Piquet",
+        "wins": 3
+      },
+      {
+        "driver_id": "alan-jones",
+        "driver_name": "Alan Jones",
+        "wins": 2
+      }
+    ],
+    "history_from": 1979,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 55 main races; 54 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "hermanos-rodri",
+    "name": "Autódromo Hermanos Rodríguez",
+    "city": "Mexico City",
+    "country": "Meksiko",
+    "grand_prix_name": "Mexican Grand Prix",
+    "select_reason": "GP Meksiko sejak 1962; lintasan F1 tertinggi di dunia.",
+    "about": "Lintasan 4,304 km di Mexico City, ketinggian 2.238 m (tertinggi di F1). GP Meksiko bersejarah sejak 1962, kembali 2015. Dikenal dengan udara tipis yang mengurangi daya mesin dan run-off lebar.",
+    "layout_label": "Hermanos Rodriguez layout (2026-era, 4.304 km, high-altitude)",
+    "map_path": "circuit/hermanos-rodri.svg",
+    "top_winners": [
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 3
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 2
+      },
+      {
+        "driver_id": "jim-clark",
+        "driver_name": "Jim Clark",
+        "wins": 2
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 2
+      },
+      {
+        "driver_id": "nigel-mansell",
+        "driver_name": "Nigel Mansell",
+        "wins": 2
+      }
+    ],
+    "history_from": 1963,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 21 main races; 20 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "hungaroring",
+    "name": "Hungaroring",
+    "city": "Budapest",
+    "country": "Hongaria",
+    "grand_prix_name": "Hungarian Grand Prix",
+    "select_reason": "GP Hungaria sejak 1986; lintasan teknikal lambat khas Eropa Tengah.",
+    "about": "Lintasan teknis lambat di Szentendre, Hongaria, GP sejak 1986. Dikenal punya tikungan rapat dan run-off lebar, cocok untuk balapan berisiko rendah dan sering jadi tempat debut lintasan teknikal.",
+    "layout_label": "Hungaroring layout (2026-era, 4.381 km, slow technical)",
+    "map_path": "circuit/hungaroring.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 8
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 4
+      },
+      {
+        "driver_id": "ayrton-senna",
+        "driver_name": "Ayrton Senna",
+        "wins": 3
+      },
+      {
+        "driver_id": "damon-hill",
+        "driver_name": "Damon Hill",
+        "wins": 2
+      },
+      {
+        "driver_id": "jacques-villeneuve",
+        "driver_name": "Jacques Villeneuve",
+        "wins": 2
+      }
+    ],
+    "history_from": 1986,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 41 main races; 40 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "interlagos",
+    "name": "Autódromo José Carlos Pace (Interlagos)",
+    "city": "São Paulo",
+    "country": "Brasil",
+    "grand_prix_name": "Brazilian Grand Prix",
+    "select_reason": "GP Brasil sejak 1973; balapan ikonik Amerika Selatan.",
+    "about": "Lintasan anti-clockwise 4,309 km di São Paulo, Brasil, GP sejak 1973. Dikenal dengan 'Senna S', run-off sempit, dan balapan dramatis akhir musim; tuan rumah penutup musim lama.",
+    "layout_label": "Interlagos layout (2026-era, 4.309 km, anti-clockwise with Senna S)",
+    "map_path": "circuit/interlagos.svg",
+    "top_winners": [
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 6
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 4
+      },
+      {
+        "driver_id": "carlos-reutemann",
+        "driver_name": "Carlos Reutemann",
+        "wins": 3
+      },
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 3
+      },
+      {
+        "driver_id": "ayrton-senna",
+        "driver_name": "Ayrton Senna",
+        "wins": 2
+      }
+    ],
+    "history_from": 1973,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 48 main races; 47 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "las-vegas",
+    "name": "Las Vegas Strip Circuit",
+    "city": "Las Vegas",
+    "country": "Amerika Serikat",
+    "grand_prix_name": "Las Vegas Grand Prix",
+    "select_reason": "GP malam Amerika sejak 2023; street circuit terpanjang di kalender.",
+    "about": "Lintasan jalanan 6,201 km di Las Vegas Strip, GP sejak 2023, balapan malam. Dikenal sebagai street circuit terpanjang F1 dan dengan penonton 700.000+ di tribun.",
+    "layout_label": "Las Vegas Strip layout (2026-era, 6.201 km, night street circuit)",
+    "map_path": "circuit/las-vegas.svg",
+    "top_winners": [
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 3
+      },
+      {
+        "driver_id": "george-russell",
+        "driver_name": "George Russell",
+        "wins": 1
+      }
+    ],
+    "history_from": 2023,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 4 main races; 3 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "marina-bay",
+    "name": "Marina Bay Street Circuit",
+    "city": "Singapore",
+    "country": "Singapura",
+    "grand_prix_name": "Singapore Grand Prix",
+    "select_reason": "GP malam pertama di F1; street circuit ikonik kota modern.",
+    "about": "Lintasan jalanan 4,940 km mengelilingi Marina Bay, Singapura, GP sejak 2008. Dikenal sebagai balapan malam pertama F1, dengan lampu kota dan run-off sempit yang membuat kesalahan mahal.",
+    "layout_label": "Marina Bay layout (2026-era, 4.940 km, night street circuit)",
+    "map_path": "circuit/marina-bay.svg",
+    "top_winners": [
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 5
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 4
+      },
+      {
+        "driver_id": "fernando-alonso",
+        "driver_name": "Fernando Alonso",
+        "wins": 2
+      },
+      {
+        "driver_id": "carlos-sainz-jr",
+        "driver_name": "Carlos Sainz Jr.",
+        "wins": 1
+      },
+      {
+        "driver_id": "george-russell",
+        "driver_name": "George Russell",
+        "wins": 1
+      }
+    ],
+    "history_from": 2008,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 17 main races; 16 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "monaco",
+    "name": "Circuit de Monaco",
+    "city": "Monaco",
+    "country": "Monako",
+    "grand_prix_name": "Monaco Grand Prix",
+    "select_reason": "Ikon street racing; GP paling bersejarah dan ditonton di F1.",
+    "about": "Lintasan jalanan paling terkenal di F1, 3,337 km menuruni Monte Carlo. Balapan paling lambat, padat, dan dramatis; run-off hampir nol dan setiap kesalahan langsung ke barrier. Tuan rumah sejak 1929 (GP WDC sejak 1950).",
+    "layout_label": "Monaco street layout (2026-era, 3.337 km, street with Casino + Larrousse)",
+    "map_path": "circuit/monaco.svg",
+    "top_winners": [
+      {
+        "driver_id": "ayrton-senna",
+        "driver_name": "Ayrton Senna",
+        "wins": 6
+      },
+      {
+        "driver_id": "graham-hill",
+        "driver_name": "Graham Hill",
+        "wins": 5
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 5
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 4
+      },
+      {
+        "driver_id": "jackie-stewart",
+        "driver_name": "Jackie Stewart",
+        "wins": 3
+      }
+    ],
+    "history_from": 1929,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 72 main races; 71 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "monza",
+    "name": "Autodromo Nazionale Monza",
+    "city": "Monza",
+    "country": "Italia",
+    "grand_prix_name": "Italian Grand Prix",
+    "select_reason": "Katedral F1; GP Italia sejak 1950, lintasan tercepat di kalender.",
+    "about": "'Katedral F1', lintasan tercepat di kalender 5,793 km dengan run-off lurus. GP Italia sejak 1950. Dua chicane menetralkan DRS di kecepatan tinggi; dikenal dengan parabolik berkecepatan tinggi.",
+    "layout_label": "Monza layout (2026-era, 5.793 km, high-speed with two chicanes)",
+    "map_path": "circuit/monza.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 5
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 5
+      },
+      {
+        "driver_id": "nelson-piquet",
+        "driver_name": "Nelson Piquet",
+        "wins": 4
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 3
+      },
+      {
+        "driver_id": "juan-manuel-fangio",
+        "driver_name": "Juan Manuel Fangio",
+        "wins": 3
+      }
+    ],
+    "history_from": 1950,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 77 main races; 76 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "red-bull-ring",
+    "name": "Red Bull Ring (Österreichring)",
+    "city": "Spielberg",
+    "country": "Austria",
+    "grand_prix_name": "Austrian Grand Prix",
+    "select_reason": "GP Austria bersejarah sejak 1963; lintasan paling cepat di kalender.",
+    "about": "Lintasan cepat sepanjang 4,318 km di Spielberg, Austria, bekas Österreichring 1927 (non-WDC) dan GP Austria sejak 1963. Dikenal paling cepat dan paling 'flowing' di kalender; overtake sulit.",
+    "layout_label": "Red Bull Ring layout (2026-era, 4.318 km, fast flowing)",
+    "map_path": "circuit/red-bull-ring.svg",
+    "top_winners": [
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 4
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 3
+      },
+      {
+        "driver_id": "alan-jones",
+        "driver_name": "Alan Jones",
+        "wins": 2
+      },
+      {
+        "driver_id": "george-russell",
+        "driver_name": "George Russell",
+        "wins": 2
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 2
+      }
+    ],
+    "history_from": 1927,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 39 main races; 38 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "sepang",
+    "name": "Sepang International Circuit",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "grand_prix_name": "Malaysian Grand Prix (1999-2017) / Bahrain GP in Malaysia (2026)",
+    "select_reason": "GP Asia Tenggara ikonik; venue balapan Asia sejak 1999.",
+    "about": "Lintasan 5,545 km di Kuala Lumpur, GP Malaysia 1999-2017; kembali 2026 sebagai tuan rumah 'Bahrain GP in Malaysia'. Dikenal punya tikungan 6-7 berkecepatan tinggi dan run-off lebar.",
+    "layout_label": "Sepang layout (2026-era, 5.545 km, fast with high-speed chicanes)",
+    "map_path": "circuit/sepang.svg",
+    "top_winners": [
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 4
+      },
+      {
+        "driver_id": "fernando-alonso",
+        "driver_name": "Fernando Alonso",
+        "wins": 3
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 3
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 2
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 2
+      }
+    ],
+    "history_from": 2017,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 20 main races; 19 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "shanghai",
+    "name": "Shanghai International Circuit",
+    "city": "Shanghai",
+    "country": "China",
+    "grand_prix_name": "Chinese Grand Prix",
+    "select_reason": "Salah satu lintasan terpanjang dan paling fotogenik di kalender; GP Asia paling populer.",
+    "about": "Lintasan berbentuk M sepanjang 5,451 km yang jadi GP China sejak 2004 (2004-2008, 2016-2019, kembali 2024). Salah satu lintasan terpanjang F1 dan dikenal punya tikungan berkecepatan tinggi yang ikonik.",
+    "layout_label": "Shanghai layout (2026-era, 5.451 km, 'M' shape)",
+    "map_path": "circuit/shanghai.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 6
+      },
+      {
+        "driver_id": "fernando-alonso",
+        "driver_name": "Fernando Alonso",
+        "wins": 2
+      },
+      {
+        "driver_id": "nico-rosberg",
+        "driver_name": "Nico Rosberg",
+        "wins": 2
+      },
+      {
+        "driver_id": "daniel-ricciardo",
+        "driver_name": "Daniel Ricciardo",
+        "wins": 1
+      },
+      {
+        "driver_id": "jenson-button",
+        "driver_name": "Jenson Button",
+        "wins": 1
+      }
+    ],
+    "history_from": 2006,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 19 main races; 18 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "silverstone",
+    "name": "Silverstone Circuit",
+    "city": "Silverstone",
+    "country": "Inggris",
+    "grand_prix_name": "British Grand Prix",
+    "select_reason": "GP Inggris sejak 1950; lintasan klasik paling cepat di F1.",
+    "about": "Salah satu lintasan tercepat di dunia dengan 5,891 km dan 19 tikungan. Dikenal punya Maggots-Beckettes, Stowe, dan Copse berkecepatan tinggi. Tuan rumah GP Inggris sejak 1950 (kecuali tahun Aintree/Brands Hatch).",
+    "layout_label": "Silverstone layout (2026-era, 5.891 km, classic high-speed)",
+    "map_path": "circuit/silverstone.svg",
+    "top_winners": [
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 9
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 5
+      },
+      {
+        "driver_id": "jim-clark",
+        "driver_name": "Jim Clark",
+        "wins": 3
+      },
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 3
+      },
+      {
+        "driver_id": "nigel-mansell",
+        "driver_name": "Nigel Mansell",
+        "wins": 3
+      }
+    ],
+    "history_from": 1950,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 60 main races; 59 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "spa",
+    "name": "Circuit de Spa-Francorchamps",
+    "city": "Spa",
+    "country": "Belgia",
+    "grand_prix_name": "Belgian Grand Prix",
+    "select_reason": "GP Belgia bersejarah; lintasan terpanjang dan paling indah di F1.",
+    "about": "Lintasan terpanjang F1 (7,004 km) melintasi hutan Ardennes, Belgia. Ikonik dengan Eau Rouge-Radillon, La Source, dan Copse. Dikenal sebagai salah satu lintasan paling indah dan bergoyang di dunia.",
+    "layout_label": "Spa layout (2026-era, 7.004 km, Eau Rouge-Radillon)",
+    "map_path": "circuit/spa.svg",
+    "top_winners": [
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 6
+      },
+      {
+        "driver_id": "ayrton-senna",
+        "driver_name": "Ayrton Senna",
+        "wins": 5
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 5
+      },
+      {
+        "driver_id": "jim-clark",
+        "driver_name": "Jim Clark",
+        "wins": 4
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 4
+      }
+    ],
+    "history_from": 1950,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 71 main races; 70 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "suzuka",
+    "name": "Suzuka Circuit",
+    "city": "Suzuka",
+    "country": "Jepang",
+    "grand_prix_name": "Japanese Grand Prix",
+    "select_reason": "Satu-satunya track F1 dengan overpass (figure-eight); fitur unik wajib ditampilkan di katalog.",
+    "about": "Satu-satunya lintasan F1 dengan bentuk angka delapan (figure-eight) dan overpass di Tikungan 8. Dikenal punya tikungan 130R berkecepatan tinggi dan run-off lebar. Tuan rumah GP Jepang sejak 1987.",
+    "layout_label": "Suzuka layout (2026-era, 5.807 km, figure-eight with overpass)",
+    "map_path": "circuit/suzuka.svg",
+    "top_winners": [
+      {
+        "driver_id": "michael-schumacher",
+        "driver_name": "Michael Schumacher",
+        "wins": 6
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 5
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 4
+      },
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 4
+      },
+      {
+        "driver_id": "ayrton-senna",
+        "driver_name": "Ayrton Senna",
+        "wins": 2
+      }
+    ],
+    "history_from": 1987,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 40 main races; 39 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "yas-marina",
+    "name": "Yas Marina Circuit",
+    "city": "Abu Dhabi",
+    "country": "Uni Emirat Arab",
+    "grand_prix_name": "Abu Dhabi Grand Prix (season closer)",
+    "select_reason": "GP Abu Dhabi penutup musim; balapan dramatis sejak 2009.",
+    "about": "Lintasan 5,281 km di Yas Island, UEA, GP sejak 2009 dan sering penutup musim. Dikenal dengan Tikungan 1-4 cepat dan layout yang direvisi 2021 (chicane baru). Balapan malam di ujung musim.",
+    "layout_label": "Yas Marina layout (post-2021, 5.281 km, Turn 3-4 revised)",
+    "map_path": "circuit/yas-marina.svg",
+    "top_winners": [
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 6
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver_name": "Lewis Hamilton",
+        "wins": 5
+      },
+      {
+        "driver_id": "sebastian-vettel",
+        "driver_name": "Sebastian Vettel",
+        "wins": 3
+      },
+      {
+        "driver_id": "kimi-raikk-nen",
+        "driver_name": "Kimi Räikkönen",
+        "wins": 1
+      },
+      {
+        "driver_id": "lando-norris",
+        "driver_name": "Lando Norris",
+        "wins": 1
+      }
+    ],
+    "history_from": 2009,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 18 main races; 17 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  },
+  {
+    "id": "zandvoort",
+    "name": "Circuit Zandvoort",
+    "city": "Zandvoort",
+    "country": "Belanda",
+    "grand_prix_name": "Dutch Grand Prix",
+    "select_reason": "GP Belanda bersejarah; satu-satunya track F1 dengan tikungan berbank.",
+    "about": "Lintasan tepi pantai di Belanda, 4,259 km, GP sejak 1952. Dikenal punya tikungan berbank (high-speed banking) dan pemandangan Laut Utara yang ikonik; satu-satunya track F1 dengan banked turns.",
+    "layout_label": "Zandvoort layout (2026-era, 4.259 km, seaside with banked turns)",
+    "map_path": "circuit/zandvoort.svg",
+    "top_winners": [
+      {
+        "driver_id": "jim-clark",
+        "driver_name": "Jim Clark",
+        "wins": 4
+      },
+      {
+        "driver_id": "jackie-stewart",
+        "driver_name": "Jackie Stewart",
+        "wins": 3
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver_name": "Max Verstappen",
+        "wins": 3
+      },
+      {
+        "driver_id": "niki-lauda",
+        "driver_name": "Niki Lauda",
+        "wins": 3
+      },
+      {
+        "driver_id": "alain-prost",
+        "driver_name": "Alain Prost",
+        "wins": 2
+      }
+    ],
+    "history_from": 1952,
+    "history_to": 2026,
+    "history_status": "partial",
+    "source_ids": [
+      "f1com-calendar",
+      "fia-entry-list",
+      "wikipedia-2026"
+    ],
+    "as_of": "2026-12-12",
+    "_qa_note": "Winners+venues verified for 36 main races; 35 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "references": [
+      {
+        "name": "tracinginsights-results",
+        "url": "https://tracinginsights.com/stats/grands-prix"
+      },
+      {
+        "name": "f1com-calendar",
+        "url": "https://www.formula1.com/en/racing/2026"
+      },
+      {
+        "name": "fia-entry-list",
+        "url": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship-entry"
+      },
+      {
+        "name": "wikipedia-2026",
+        "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+    ]
+  }
+]

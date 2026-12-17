@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "fullName": "Scuderia Ferrari HP",
+    "accent": "#ff3948"
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "fullName": "McLaren Mastercard F1 Team",
+    "accent": "#ff8d24"
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes",
+    "fullName": "Mercedes-AMG Petronas F1 Team",
+    "accent": "#27e1d2"
+  },
+  {
+    "id": "red-bull-racing",
+    "name": "Red Bull Racing",
+    "fullName": "Oracle Red Bull Racing",
+    "accent": "#5981ff"
+  },
+  {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "fullName": "Aston Martin Aramco F1 Team",
+    "accent": "#14bb8e"
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "fullName": "Audi Revolut F1 Team",
+    "accent": "#ff584d"
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine",
+    "fullName": "BWT Alpine F1 Team",
+    "accent": "#ef93c6"
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac",
+    "fullName": "Cadillac Formula 1 Team",
+    "accent": "#d5c28a"
+  }
+]

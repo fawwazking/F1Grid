@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "fullName": "Scuderia Ferrari HP",
+    "accent": "#ff3948",
+    "model": "SF-26",
+    "year": 2026,
+    "titles": 16,
+    "drivers": [
+      {
+        "name": "Charles Leclerc",
+        "number": 16,
+        "titles": 0,
+        "wins": 9
+      },
+      {
+        "name": "Lewis Hamilton",
+        "number": 44,
+        "titles": 7,
+        "wins": 106
+      }
+    ],
+    "modelFile": "/assets/studio/ferrari-sf26.glb"
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "fullName": "McLaren Mastercard F1 Team",
+    "accent": "#ff8d24",
+    "model": "MCL39",
+    "year": 2025,
+    "titles": 10,
+    "drivers": [
+      {
+        "name": "Lando Norris",
+        "number": 1,
+        "titles": 1,
+        "wins": 14
+      },
+      {
+        "name": "Oscar Piastri",
+        "number": 81,
+        "titles": 0,
+        "wins": 9
+      }
+    ],
+    "modelFile": "/assets/studio/mcl39.glb"
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes",
+    "fullName": "Mercedes-AMG Petronas F1 Team",
+    "accent": "#27e1d2",
+    "model": "W17",
+    "year": 2026,
+    "titles": 9,
+    "drivers": [
+      {
+        "name": "George Russell",
+        "number": 63,
+        "titles": 0,
+        "wins": 8
+      },
+      {
+        "name": "Kimi Antonelli",
+        "number": 12,
+        "titles": 1,
+        "wins": 10
+      }
+    ],
+    "modelFile": "/assets/studio/mercedes-w17.glb"
+  },
+  {
+    "id": "red-bull-racing",
+    "name": "Red Bull Racing",
+    "fullName": "Oracle Red Bull Racing",
+    "accent": "#5981ff",
+    "model": "RB22",
+    "year": 2026,
+    "titles": 6,
+    "drivers": [
+      {
+        "name": "Max Verstappen",
+        "number": 3,
+        "titles": 4,
+        "wins": 76
+      },
+      {
+        "name": "Isack Hadjar",
+        "number": 6,
+        "titles": 0,
+        "wins": 0
+      }
+    ],
+    "modelFile": "/assets/studio/red-bull-rb22.glb"
+  },
+  {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "fullName": "Aston Martin Aramco F1 Team",
+    "accent": "#14bb8e",
+    "model": "AMR26",
+    "year": 2026,
+    "titles": 0,
+    "drivers": [
+      {
+        "name": "Fernando Alonso",
+        "number": 14,
+        "titles": 2,
+        "wins": 32
+      },
+      {
+        "name": "Lance Stroll",
+        "number": 18,
+        "titles": 0,
+        "wins": 0
+      }
+    ],
+    "modelFile": "/assets/studio/aston-martin-amr26.glb"
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "fullName": "Audi Revolut F1 Team",
+    "accent": "#ff584d",
+    "model": "R26",
+    "year": 2026,
+    "titles": 0,
+    "drivers": [
+      {
+        "name": "Nico Hülkenberg",
+        "number": 27,
+        "titles": 0,
+        "wins": 0
+      },
+      {
+        "name": "Gabriel Bortoleto",
+        "number": 5,
+        "titles": 0,
+        "wins": 0
+      }
+    ],
+    "modelFile": "/assets/studio/audi-r26.glb"
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine",
+    "fullName": "BWT Alpine F1 Team",
+    "accent": "#ef93c6",
+    "model": "A525",
+    "year": 2025,
+    "titles": 0,
+    "drivers": [
+      {
+        "name": "Pierre Gasly",
+        "number": 10,
+        "titles": 0,
+        "wins": 1
+      },
+      {
+        "name": "Franco Colapinto",
+        "number": 43,
+        "titles": 0,
+        "wins": 0
+      }
+    ],
+    "modelFile": "/assets/studio/alpine-a525.glb"
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac",
+    "fullName": "Cadillac Formula 1 Team",
+    "accent": "#d5c28a",
+    "model": "MAC26",
+    "year": 2026,
+    "titles": 0,
+    "drivers": [
+      {
+        "name": "Valtteri Bottas",
+        "number": 77,
+        "titles": 0,
+        "wins": 10
+      },
+      {
+        "name": "Sergio Pérez",
+        "number": 11,
+        "titles": 0,
+        "wins": 6
+      }
+    ],
+    "modelFile": "/assets/studio/cadillac-mac26.glb"
+  }
+]
