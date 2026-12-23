@@ -1,0 +1,21 @@
+id,team_id,circuit_id,topic,text,source_id
+ferrari-foundation,ferrari,,foundation,"Scuderia Ferrari didirikan oleh Enzo Ferrari di Modena, Italia, pada 16 November 1929. Pada awalnya, tim tersebut mengikuti balapan menggunakan mobil Alfa Romeo.",ferrari-foundation
+ferrari-identity,ferrari,,identity,Scuderia Ferrari HP adalah tim Formula 1 asal Italia yang bermarkas di Maranello. Ferrari telah mengikuti kejuaraan dunia Formula 1 sejak 1950.,f1-ferrari
+ferrari-debut,ferrari,,debut,Debut Ferrari dalam kejuaraan dunia Formula 1 berlangsung pada Grand Prix Monako 1950.,ferrari-debut
+ferrari-early-championships,ferrari,,early-championships,"Ferrari meraih gelar konstruktor dunia pertama pada musim 1961 dan gelar keduanya pada 1964. Gelar berikutnya diraih pada 1975, 1976, 1977, dan 1979.",fia-wcc
+ferrari-championships-1980s,ferrari,,championships-1980s,"Pada dekade 1980-an, Ferrari memenangkan gelar konstruktor Formula 1 pada 1982 dan 1983.",fia-wcc
+ferrari-championships-1999-2004,ferrari,,championships-1999-2004,"Ferrari menjuarai kejuaraan konstruktor enam musim berturut-turut, yaitu 1999, 2000, 2001, 2002, 2003, dan 2004.",fia-wcc
+ferrari-championships-2007-2008,ferrari,,championships-2007-2008,Ferrari kembali menjuarai kejuaraan konstruktor pada 2007 dan 2008.,fia-wcc
+ferrari-leclerc,ferrari,,leclerc,Charles Leclerc merupakan pembalap asal Monako dengan nomor 16. Ia membalap untuk Ferrari pada musim 2026. Kemenangan Grand Prix F1 pertamanya diraih bersama Ferrari di Spa-Francorchamps pada 2019.,f1-leclerc
+ferrari-hamilton,ferrari,,hamilton,Lewis Hamilton adalah pembalap asal Britania Raya dengan nomor 44. Ia membalap untuk Ferrari pada musim 2026 dan merupakan juara dunia pembalap Formula 1 sebanyak tujuh kali.,f1-hamilton
+ferrari-season-2026,ferrari,,season-2026,"Pada musim Formula 1 2026, Ferrari menggunakan mobil SF-26. Ferrari mengakhiri musim di posisi kedua klasemen konstruktor dengan 545 poin dan dua kemenangan Grand Prix.",f1-ferrari
+spa-location,,spa,location,"Circuit de Spa-Francorchamps terletak di wilayah Stavelot dan Malmedy, Belgia, dalam kawasan Ardennes. Nama sirkuit merujuk pada kawasan Spa dan Francorchamps.",spa-corners
+spa-modern-layout,,spa,modern-layout,"Konfigurasi Spa-Francorchamps sepanjang 7,004 kilometer berlaku sejak perubahan lintasan pada 2007.",spa-gp-history
+spa-history,,spa,history,Spa menjadi tuan rumah Grand Prix Formula 1 sejak 1950. Balapan F1 terakhir di lintasan lama berlangsung pada 1970. Lintasan yang lebih pendek diperkenalkan pada 1979 dan Formula 1 kembali berlomba di Spa pada 1983.,spa-gp-history
+spa-venue-distinction,,spa,venue-distinction,"Grand Prix Belgia juga pernah digelar di Nivelles pada 1972 dan 1974 serta Zolder pada 1973, 1975 sampai 1982, dan 1984. Balapan tersebut berada di luar cakupan statistik kemenangan Spa-Francorchamps.",statsf1-belgium
+spa-eau-rouge-raidillon,,spa,eau-rouge-raidillon,"Rangkaian Eau Rouge dan Raidillon dikenal karena perubahan elevasinya. Eau Rouge berada di bagian bawah, lalu mobil mendaki melalui Raidillon menuju Kemmel Straight.",spa-corners
+spa-la-source-kemmel,,spa,la-source-kemmel,"La Source merupakan tikungan tajam yang dilalui setelah garis start. Setelah turunan menuju Eau Rouge dan tanjakan Raidillon, mobil menuju Kemmel Straight dan rangkaian tikungan Les Combes.",spa-corners
+spa-pouhon-blanchimont,,spa,pouhon-blanchimont,"Pouhon merupakan tikungan kiri berkecepatan tinggi di Spa. Blanchimont terletak menjelang bagian akhir lintasan, sebelum chicane menuju garis finis.",spa-corners
+spa-overtake-2000,,spa,overtake-2000,"Pada Grand Prix Belgia 2000, Mika Häkkinen menyalip Michael Schumacher ketika keduanya menyusul Ricardo Zonta menuju Les Combes. Häkkinen kemudian memenangkan balapan.",f1-spa-2026-preview
+spa-race-2024,,spa,race-2024,Lewis Hamilton tercatat sebagai pemenang Grand Prix Belgia 2024 setelah George Russell didiskualifikasi karena berat mobilnya berada di bawah batas minimum.,f1-belgium-2024
+spa-race-2026,,spa,race-2026,"Kimi Antonelli bersama Mercedes memenangkan Grand Prix Belgia 2026 di Spa-Francorchamps setelah 44 putaran. Charles Leclerc finis kedua dengan selisih 1,952 detik.",f1-belgium-2026

@@ -117,7 +117,7 @@ body:has(.team-studio:not([data-phase="garage"])) .site-footer { display: none; 
 .team-roster a { display: inline-block; margin-top: 13px; }
 
 @media (max-width: 680px) {
-  .studio-options { grid-template-columns: repeat(4, minmax(0, 1fr)); bottom: 23px; gap: 6px; }
+  .studio-options { grid-template-columns: repeat(4, minmax(0, 1fr)); bottom: max(23px, calc(env(safe-area-inset-bottom) + 12px)); gap: 6px; }
   .studio-team { min-height: 64px; padding: 6px 3px; }
   .studio-mark { height: 34px; }
   .team-profile-intro, .team-history, .team-titles, .team-roster { grid-template-columns: minmax(0, 1fr); }

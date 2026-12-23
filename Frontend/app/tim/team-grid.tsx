@@ -7,6 +7,8 @@ import * as m from 'motion/react-m';
 import teams from '../../data/studio-teams.json';
 import { TeamProfile } from './team-profile';
 import { teamProfiles } from './team-profiles';
+import { ContextChat } from '../context-chat';
+import { useLanguage } from '../language';
 
 type Team = (typeof teams)[number];
 type Engine = ReturnType<typeof import('./studio-engine').createStudio>;
@@ -31,6 +33,7 @@ function TeamQuery({ sync }: { sync: () => void }) {
 }
 
 export function TeamStudio() {
+  const { locale, t } = useLanguage();
   const [team, setTeam] = useState<Team>();
   const [phase, setPhase] = useState<Phase>('studio');
   const [model, setModel] = useState<Model>('idle');
@@ -41,6 +44,8 @@ export function TeamStudio() {
   const engine = useRef<Engine | null>(null);
   const engineFailed = useRef(false);
   const chosen = useRef<{ team: Team; animate: boolean }>(undefined);
+
+  useEffect(() => { engine.current?.updateAccessibilityLabel(); }, [locale]);
 
   const arrive = useCallback(() => {
     setPhase('garage');
@@ -130,7 +135,7 @@ export function TeamStudio() {
         <div className="studio-canvas" ref={host} aria-busy={model === 'loading'} />
         <div className="studio-shade" aria-hidden="true" />
         <h1 className="sr-only" tabIndex={-1} ref={viewHeading}>
-          {team && phase === 'garage' ? 'Garage ' + team.name : 'Tim F1'}
+          {team && phase === 'garage' ? 'Garage ' + team.name : t('Tim F1', 'F1 Teams')}
         </h1>
         <MotionConfig reducedMotion="user"><LazyMotion features={domAnimation}>
         <div className="studio-options" ref={options} inert={phase !== 'studio'}>
@@ -162,12 +167,13 @@ export function TeamStudio() {
         </LazyMotion></MotionConfig>
         {team && phase !== 'studio' && (
           <>
-            <button type="button" className="studio-back back-arrow" onClick={back} aria-label="Pilih tim lain"><span aria-hidden="true">←</span></button>
-            {model === 'unavailable' && <p className="studio-status" role="status">Model 3D belum bisa dimuat.</p>}
+            <button type="button" className="studio-back back-arrow" onClick={back} aria-label={t('Pilih tim lain', 'Choose another team')}><span aria-hidden="true">←</span></button>
+            {model === 'unavailable' && <p className="studio-status" role="status">{t('Model 3D belum bisa dimuat.', 'The 3D model could not be loaded.')}</p>}
           </>
         )}
       </div>
       {team && phase === 'garage' && <TeamProfile key={team.id} team={team} />}
+      {team && phase === 'garage' && <ContextChat key={team.id} context={{ type: 'team', id: team.id }} name={team.name} accent={team.accent} />}
     </main>
   );
 }

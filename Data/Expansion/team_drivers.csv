@@ -1,0 +1,15 @@
+team_id,driver_id,season,number,source_id
+mclaren,lando-norris,2026,1,f1-mclaren
+mclaren,oscar-piastri,2026,81,f1-mclaren
+mercedes,kimi-antonelli,2026,12,f1-mercedes
+mercedes,george-russell,2026,63,f1-mercedes
+red-bull-racing,max-verstappen,2026,3,f1-red-bull-racing
+red-bull-racing,isack-hadjar,2026,6,f1-red-bull-racing
+aston-martin,fernando-alonso,2026,14,f1-aston-martin
+aston-martin,lance-stroll,2026,18,f1-aston-martin
+audi,gabriel-bortoleto,2026,5,f1-audi
+audi,nico-hulkenberg,2026,27,f1-audi
+alpine,pierre-gasly,2026,10,f1-alpine
+alpine,franco-colapinto,2026,43,f1-alpine
+cadillac,sergio-perez,2026,11,f1-cadillac
+cadillac,valtteri-bottas,2026,77,f1-cadillac

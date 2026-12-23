@@ -2,10 +2,13 @@
 
 import { useEffect, useRef } from 'react';
 import { useInView, useReducedMotion } from 'motion/react';
+import { useLanguage } from '../language';
 
 const glyphs = '0123456789ABCDEF';
 
-export function DecodeTitle({ text }: { text: string }) {
+export function DecodeTitle({ text: indonesian, english = indonesian }: { text: string; english?: string }) {
+  const { t } = useLanguage();
+  const text = t(indonesian, english);
   const visual = useRef<HTMLSpanElement>(null);
   const visible = useInView(visual, { once: true, amount: 0.55 });
   const reduceMotion = useReducedMotion();

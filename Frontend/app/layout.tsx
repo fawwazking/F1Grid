@@ -7,6 +7,7 @@ import '@fontsource/poppins/latin-700.css';
 import '@fontsource/poppins/latin-700-italic.css';
 import './globals.css';
 import { SiteFooter, SiteHeader } from './site';
+import { LanguageProvider } from './language';
 
 export const metadata: Metadata = {
   title: { default: 'F1 Grid', template: '%s · F1 Grid' },
@@ -14,5 +15,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="id"><body><SiteHeader />{children}<SiteFooter /></body></html>;
+  return <html lang="id"><body><LanguageProvider><SiteHeader />{children}<SiteFooter /></LanguageProvider></body></html>;
 }

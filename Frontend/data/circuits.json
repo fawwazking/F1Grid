@@ -1043,12 +1043,12 @@
   {
     "id": "spa",
     "name": "Circuit de Spa-Francorchamps",
-    "city": "Spa",
+    "city": "Stavelot–Malmedy",
     "country": "Belgia",
     "grand_prix_name": "Belgian Grand Prix",
     "select_reason": "GP Belgia bersejarah; lintasan terpanjang dan paling indah di F1.",
-    "about": "Lintasan terpanjang F1 (7,004 km) melintasi hutan Ardennes, Belgia. Ikonik dengan Eau Rouge-Radillon, La Source, dan Copse. Dikenal sebagai salah satu lintasan paling indah dan bergoyang di dunia.",
-    "layout_label": "Spa layout (2026-era, 7.004 km, Eau Rouge-Radillon)",
+    "about": "Lintasan 7,004 km di kawasan Ardennes, Belgia, berada di wilayah Stavelot dan Malmedy. Eau Rouge–Raidillon, La Source, Pouhon, dan Blanchimont menjadi bagian khas lintasan F1 terpanjang pada kalender musim 2026.",
+    "layout_label": "Spa layout (2026-era, 7.004 km, Eau Rouge–Raidillon)",
     "map_path": "circuit/spa.svg",
     "top_winners": [
       {
@@ -1079,14 +1079,14 @@
     ],
     "history_from": 1950,
     "history_to": 2026,
-    "history_status": "partial",
+    "history_status": "complete",
     "source_ids": [
       "f1com-calendar",
       "fia-entry-list",
       "wikipedia-2026"
     ],
-    "as_of": "2026-12-12",
-    "_qa_note": "Winners+venues verified for 71 main races; 70 historical race_date left null (identity/venue/winner verified; date not separately sourced).",
+    "as_of": "2026-12-22",
+    "_qa_note": "59 main F1 races held at Spa from 1950 through 2026; all dates and winners verified. Excludes 12 Belgian Grands Prix held at Nivelles or Zolder.",
     "references": [
       {
         "name": "tracinginsights-results",
@@ -1103,6 +1103,26 @@
       {
         "name": "wikipedia-2026",
         "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      },
+      {
+        "name": "spa-corners",
+        "url": "https://www.spa-francorchamps.be/en/news/96_the-corners-of-the-spa-francorchamps-circuit"
+      },
+      {
+        "name": "spa-gp-history",
+        "url": "https://www.spagrandprix.com/fr/le-circuit"
+      },
+      {
+        "name": "statsf1-belgium",
+        "url": "https://www.statsf1.com/en/grand-prix-belgium.aspx"
+      },
+      {
+        "name": "fia-belgium-history",
+        "url": "https://www.fia.com/sites/default/files/mediakit_2022.pdf#page=15"
+      },
+      {
+        "name": "f1-belgium-2026",
+        "url": "https://www.formula1.com/en/results/2026/races/1290/belgium/race-result"
       }
     ]
   },

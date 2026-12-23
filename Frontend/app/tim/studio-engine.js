@@ -44,7 +44,15 @@ export function createStudio(host, marks) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.autoUpdate = false;
   renderer.autoClear = false;
-  renderer.domElement.setAttribute('aria-label', 'Studio Formula 1 tiga dimensi');
+  function updateAccessibilityLabel() {
+    const english = document.documentElement.lang === 'en';
+    const orbiting = renderer.domElement.tabIndex === 0;
+    const label = orbiting
+      ? (english ? '3D model. Use the left and right arrow keys to orbit the car.' : 'Model 3D. Gunakan panah kiri dan kanan untuk mengitari mobil.')
+      : (english ? 'Three-dimensional Formula 1 studio' : 'Studio Formula 1 tiga dimensi');
+    renderer.domElement.setAttribute('aria-label', label);
+  }
+  updateAccessibilityLabel();
   host.append(renderer.domElement);
 
   const scene = new THREE.Scene();
@@ -219,7 +227,7 @@ export function createStudio(host, marks) {
     controls.target.copy(garageLook);
     controls.enabled = true;
     renderer.domElement.tabIndex = 0;
-    renderer.domElement.setAttribute('aria-label', 'Model 3D. Gunakan panah kiri dan kanan untuk mengitari mobil.');
+    updateAccessibilityLabel();
     controls.update();
   }
   function keyboard(event) {
@@ -252,7 +260,7 @@ export function createStudio(host, marks) {
       car = undefined;
     }
     renderer.domElement.removeAttribute('tabindex');
-    renderer.domElement.setAttribute('aria-label', 'Studio Formula 1 tiga dimensi');
+    updateAccessibilityLabel();
     renderer.shadowMap.needsUpdate = true;
   }
 
@@ -363,6 +371,7 @@ export function createStudio(host, marks) {
       });
     },
     hover(id) { hover = id; dirty = true; },
+    updateAccessibilityLabel,
     dispose() {
       disposed = true;
       clearCar();

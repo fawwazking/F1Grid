@@ -1,0 +1,8 @@
+id,name,full_name,country,headquarters,founder,founded_year,first_f1_year,first_f1_gp,season,chassis,career_gp_wins,season_gp_wins,season_position,season_points,as_of,source_id,history_source_id,debut_source_id
+mclaren,McLaren,McLaren Mastercard F1 Team,Britania Raya,"Woking, Surrey",Bruce McLaren,1963,1966,Monaco Grand Prix,2026,MCL40,206,3,4,484,2026-12-06,f1db-2026-23,history-mclaren,f1db-2026-23
+mercedes,Mercedes,Mercedes-AMG Petronas F1 Team,Jerman,"Brackley, Britania Raya",Daimler AG,2010,1954,French Grand Prix,2026,F1 W17,144,13,1,736,2026-12-06,f1db-2026-23,history-mercedes,f1db-2026-23
+red-bull-racing,Red Bull Racing,Oracle Red Bull Racing,Austria,"Milton Keynes, Britania Raya",Red Bull GmbH,2005,2005,Australian Grand Prix,2026,RB22,135,5,3,485,2026-12-06,f1db-2026-23,history-red-bull-racing,f1db-2026-23
+aston-martin,Aston Martin,Aston Martin Aramco F1 Team,Britania Raya,"Silverstone, Northamptonshire",Konsorsium Lawrence Stroll,2021,1959,Dutch Grand Prix,2026,AMR26,0,0,10,7,2026-12-06,f1db-2026-23,history-aston-martin,f1db-2026-23
+audi,Audi,Audi Revolut F1 Team,Jerman,"Hinwil, Swiss",,2026,2026,Australian Grand Prix,2026,R26,0,0,8,29,2026-12-06,f1db-2026-23,history-audi,f1db-2026-23
+alpine,Alpine,BWT Alpine F1 Team,Prancis,"Enstone, Britania Raya",,2021,2021,Bahrain Grand Prix,2026,A526,1,0,6,89,2026-12-06,f1db-2026-23,history-alpine,f1db-2026-23
+cadillac,Cadillac,Cadillac Formula 1 Team,Amerika Serikat,"Silverstone, Britania Raya",General Motors & TWG Global,2024,2026,Australian Grand Prix,2026,CA01,0,0,11,0,2026-12-06,f1db-2026-23,history-cadillac,f1db-2026-23

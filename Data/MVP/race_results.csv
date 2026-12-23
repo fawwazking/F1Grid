@@ -1,0 +1,60 @@
+race_id,season,race_date,grand_prix_name,circuit_id,winner_driver_id,winner_constructor,source_id,date_source_id
+1950-belgian-gp,1950,1950-06-18,Belgian Grand Prix,spa,juan-manuel-fangio,Alfa Romeo,fia-belgium-history,statsf1-belgium
+1951-belgian-gp,1951,1951-06-17,Belgian Grand Prix,spa,nino-farina,Alfa Romeo,fia-belgium-history,statsf1-belgium
+1952-belgian-gp,1952,1952-06-22,Belgian Grand Prix,spa,alberto-ascari,Ferrari,fia-belgium-history,statsf1-belgium
+1953-belgian-gp,1953,1953-06-21,Belgian Grand Prix,spa,alberto-ascari,Ferrari,fia-belgium-history,statsf1-belgium
+1954-belgian-gp,1954,1954-06-20,Belgian Grand Prix,spa,juan-manuel-fangio,Maserati,fia-belgium-history,statsf1-belgium
+1955-belgian-gp,1955,1955-06-05,Belgian Grand Prix,spa,juan-manuel-fangio,Mercedes-Benz,f1-belgium-1955,statsf1-belgium
+1956-belgian-gp,1956,1956-06-03,Belgian Grand Prix,spa,peter-collins,Ferrari,fia-belgium-history,statsf1-belgium
+1958-belgian-gp,1958,1958-06-15,Belgian Grand Prix,spa,tony-brooks,Vanwall,fia-belgium-history,statsf1-belgium
+1960-belgian-gp,1960,1960-06-19,Belgian Grand Prix,spa,jack-brabham,Cooper,fia-belgium-history,statsf1-belgium
+1961-belgian-gp,1961,1961-06-18,Belgian Grand Prix,spa,phil-hill,Ferrari,f1-belgium-1961,statsf1-belgium
+1962-belgian-gp,1962,1962-06-17,Belgian Grand Prix,spa,jim-clark,Lotus,fia-belgium-history,statsf1-belgium
+1963-belgian-gp,1963,1963-06-09,Belgian Grand Prix,spa,jim-clark,Lotus,fia-belgium-history,statsf1-belgium
+1964-belgian-gp,1964,1964-06-14,Belgian Grand Prix,spa,jim-clark,Lotus,fia-belgium-history,statsf1-belgium
+1965-belgian-gp,1965,1965-06-13,Belgian Grand Prix,spa,jim-clark,Lotus,fia-belgium-history,statsf1-belgium
+1966-belgian-gp,1966,1966-06-12,Belgian Grand Prix,spa,john-surtees,Ferrari,fia-belgium-history,statsf1-belgium
+1967-belgian-gp,1967,1967-06-18,Belgian Grand Prix,spa,dan-gurney,Eagle,fia-belgium-history,statsf1-belgium
+1968-belgian-gp,1968,1968-06-09,Belgian Grand Prix,spa,bruce-mclaren,McLaren,fia-belgium-history,statsf1-belgium
+1970-belgian-gp,1970,1970-06-07,Belgian Grand Prix,spa,pedro-rodriguez,BRM,fia-belgium-history,statsf1-belgium
+1983-belgian-gp,1983,1983-05-22,Belgian Grand Prix,spa,alain-prost,Renault,fia-belgium-history,statsf1-belgium
+1985-belgian-gp,1985,1985-09-15,Belgian Grand Prix,spa,ayrton-senna,Lotus,fia-belgium-history,statsf1-belgium
+1986-belgian-gp,1986,1986-05-25,Belgian Grand Prix,spa,nigel-mansell,Williams,fia-belgium-history,statsf1-belgium
+1987-belgian-gp,1987,1987-05-17,Belgian Grand Prix,spa,alain-prost,McLaren,fia-belgium-history,statsf1-belgium
+1988-belgian-gp,1988,1988-08-28,Belgian Grand Prix,spa,ayrton-senna,McLaren,fia-belgium-history,statsf1-belgium
+1989-belgian-gp,1989,1989-08-27,Belgian Grand Prix,spa,ayrton-senna,McLaren,fia-belgium-history,statsf1-belgium
+1990-belgian-gp,1990,1990-08-26,Belgian Grand Prix,spa,ayrton-senna,McLaren,fia-belgium-history,statsf1-belgium
+1991-belgian-gp,1991,1991-08-25,Belgian Grand Prix,spa,ayrton-senna,McLaren,fia-belgium-history,statsf1-belgium
+1992-belgian-gp,1992,1992-08-30,Belgian Grand Prix,spa,michael-schumacher,Benetton,fia-belgium-history,statsf1-belgium
+1993-belgian-gp,1993,1993-08-29,Belgian Grand Prix,spa,damon-hill,Williams,fia-belgium-history,statsf1-belgium
+1994-belgian-gp,1994,1994-08-28,Belgian Grand Prix,spa,damon-hill,Williams,fia-belgium-history,statsf1-belgium
+1995-belgian-gp,1995,1995-08-27,Belgian Grand Prix,spa,michael-schumacher,Benetton,fia-belgium-history,statsf1-belgium
+1996-belgian-gp,1996,1996-08-25,Belgian Grand Prix,spa,michael-schumacher,Ferrari,fia-belgium-history,statsf1-belgium
+1997-belgian-gp,1997,1997-08-24,Belgian Grand Prix,spa,michael-schumacher,Ferrari,fia-belgium-history,statsf1-belgium
+1998-belgian-gp,1998,1998-08-30,Belgian Grand Prix,spa,damon-hill,Jordan,fia-belgium-history,statsf1-belgium
+1999-belgian-gp,1999,1999-08-29,Belgian Grand Prix,spa,david-coulthard,McLaren,fia-belgium-history,statsf1-belgium
+2000-belgian-gp,2000,2000-08-27,Belgian Grand Prix,spa,mika-hakkinen,McLaren,fia-belgium-history,statsf1-belgium
+2001-belgian-gp,2001,2001-09-02,Belgian Grand Prix,spa,michael-schumacher,Ferrari,fia-belgium-history,statsf1-belgium
+2002-belgian-gp,2002,2002-09-01,Belgian Grand Prix,spa,michael-schumacher,Ferrari,fia-belgium-history,statsf1-belgium
+2004-belgian-gp,2004,2004-08-29,Belgian Grand Prix,spa,kimi-raikk-nen,McLaren,fia-belgium-history,statsf1-belgium
+2005-belgian-gp,2005,2005-09-11,Belgian Grand Prix,spa,kimi-raikk-nen,McLaren,fia-belgium-history,statsf1-belgium
+2007-belgian-gp,2007,2007-09-16,Belgian Grand Prix,spa,kimi-raikk-nen,Ferrari,fia-belgium-history,statsf1-belgium
+2008-belgian-gp,2008,2008-09-07,Belgian Grand Prix,spa,felipe-massa,Ferrari,fia-belgium-history,statsf1-belgium
+2009-belgian-gp,2009,2009-08-30,Belgian Grand Prix,spa,kimi-raikk-nen,Ferrari,fia-belgium-history,statsf1-belgium
+2010-belgian-gp,2010,2010-08-29,Belgian Grand Prix,spa,lewis-hamilton,McLaren,fia-belgium-history,statsf1-belgium
+2011-belgian-gp,2011,2011-08-28,Belgian Grand Prix,spa,sebastian-vettel,Red Bull Racing,fia-belgium-history,statsf1-belgium
+2012-belgian-gp,2012,2012-09-02,Belgian Grand Prix,spa,jenson-button,McLaren,fia-belgium-history,statsf1-belgium
+2013-belgian-gp,2013,2013-08-25,Belgian Grand Prix,spa,sebastian-vettel,Red Bull Racing,fia-belgium-history,statsf1-belgium
+2014-belgian-gp,2014,2014-08-24,Belgian Grand Prix,spa,daniel-ricciardo,Red Bull Racing,fia-belgium-history,statsf1-belgium
+2015-belgian-gp,2015,2015-08-23,Belgian Grand Prix,spa,lewis-hamilton,Mercedes,fia-belgium-history,statsf1-belgium
+2016-belgian-gp,2016,2016-08-28,Belgian Grand Prix,spa,nico-rosberg,Mercedes,fia-belgium-history,statsf1-belgium
+2017-belgian-gp,2017,2017-08-27,Belgian Grand Prix,spa,lewis-hamilton,Mercedes,fia-belgium-history,statsf1-belgium
+2018-belgian-gp,2018,2018-08-26,Belgian Grand Prix,spa,sebastian-vettel,Ferrari,fia-belgium-history,statsf1-belgium
+2019-belgian-gp,2019,2019-09-01,Belgian Grand Prix,spa,charles-leclerc,Ferrari,fia-belgium-history,statsf1-belgium
+2020-belgian-gp,2020,2020-08-30,Belgian Grand Prix,spa,lewis-hamilton,Mercedes,fia-belgium-history,statsf1-belgium
+2021-belgian-gp,2021,2021-08-29,Belgian Grand Prix,spa,max-verstappen,Red Bull Racing,fia-belgium-history,statsf1-belgium
+2022-belgian-gp,2022,2022-08-28,Belgian Grand Prix,spa,max-verstappen,Red Bull Racing,f1-spa-2026-preview,statsf1-belgium
+2023-belgian-gp,2023,2023-07-30,Belgian Grand Prix,spa,max-verstappen,Red Bull Racing,f1-spa-2026-preview,statsf1-belgium
+2024-belgian-gp,2024,2024-07-28,Belgian Grand Prix,spa,lewis-hamilton,Mercedes,f1-belgium-2024,statsf1-belgium
+2025-belgian-gp,2025,2025-07-27,Belgian Grand Prix,spa,oscar-piastri,McLaren,f1-spa-2026-preview,statsf1-belgium
+2026-belgian-gp,2026,2026-07-19,Belgian Grand Prix,spa,kimi-antonelli,Mercedes,f1-belgium-2026,statsf1-belgium

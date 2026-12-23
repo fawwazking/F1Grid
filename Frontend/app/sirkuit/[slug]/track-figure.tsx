@@ -1,8 +1,10 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useLanguage } from '../../language';
 
 export function TrackFigure({ id, name }: { id: string; name: string }) {
+  const { t } = useLanguage();
   const figure = useRef<HTMLElement>(null);
   const [failedId, setFailedId] = useState<string>();
 
@@ -20,8 +22,8 @@ export function TrackFigure({ id, name }: { id: string; name: string }) {
   }, [id]);
 
   return (
-    <figure className="track-figure" ref={figure} aria-label={'Model 3D lintasan ' + name}>
-      {failedId === id && <p className="track-unavailable" role="status">Model 3D lintasan belum bisa ditampilkan.</p>}
+    <figure className="track-figure" ref={figure} aria-label={t('Model 3D lintasan ' + name, '3D track model of ' + name)}>
+      {failedId === id && <p className="track-unavailable" role="status">{t('Model 3D lintasan belum bisa ditampilkan.', 'The 3D track model could not be displayed.')}</p>}
     </figure>
   );
 }
